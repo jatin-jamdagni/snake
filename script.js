@@ -64,7 +64,7 @@ restartBtn.addEventListener("click", () => {
   intervalId = setInterval(() => {
     render();
   }, speed);
-  // ✅ Restart timer
+
   timerId = setInterval(() => {
     let [mins, secs] = time.split(":").map(Number);
 
@@ -140,7 +140,7 @@ function render() {
 
   for (let i = 0; i < snake.length; i++) {
     if (snake[i].x === head.x && snake[i].y === head.y) {
-      // Game over
+
 
       localStorage.setItem("highScore", highScore);
       modal.style.display = "flex";
